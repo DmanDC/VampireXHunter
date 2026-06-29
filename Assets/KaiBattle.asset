@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a08f5e3f677a0e468c8dbddd5b762d8, type: 3}
+  m_Name: KaiBattle
+  m_EditorClassIdentifier: 
+  enemyName: ???
+  maxHP: 100
+  maxMP: 100
+  attack: 10
+  skills:
+  - {fileID: 11400000, guid: b092036a19f106447a23cd2ca93c3ff5, type: 2}
+  battlePrefab: {fileID: 1049860960187724292, guid: 032398c56b2ed6f40995ea4c167c60aa, type: 3}
